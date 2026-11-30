@@ -1,5 +1,5 @@
 // Network first so updates show up whenever the phone is online; cache as an offline fallback.
-const CACHE = "rtb-lock-4d4428e216";
+const CACHE = "rtb-lock-e78f64d389";
 const SHELL = ["./", "apple-touch-icon.png", "bank.bin", "bank.html", "gmat.bin", "gmat.html", "gre.bin", "gre.html", "guide.bin", "guide.html", "icon-192.png", "icon-512.png", "index.bin", "index.html", "interview.bin", "interview.html", "manifest.webmanifest", "preprogram.bin", "preprogram.html", "speaking.bin", "speaking.html", "vaccins.bin", "vaccins.html"];
 
 self.addEventListener("install", (event) => {
